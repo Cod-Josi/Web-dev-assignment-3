@@ -1,0 +1,517 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+    
+}
+
+img {
+    max-width: 100%;
+}
+
+html,body {
+    font-size: 20px;
+    font-family: 'montserrat', sans-serif;
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+
+/* HEADER */
+.header-wrapper {
+    background: black;
+    color: white;
+    font-weight: 200;
+    font-size: 0.75em;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+   
+}
+
+.header-wrapper ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    align-items: center;
+}
+
+.internal-wrapper {
+    width: 100%;
+    max-width: 980px;
+    padding: 0 10px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.header-wrapper .header-links-wrapper ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.header-wrapper .header-links-wrapper ul li {
+    display: inline-block;
+    padding: 14px 0 8px;
+    height: 25px;
+    opacity: 0.8;
+}
+
+.header-wrapper .header-links-wrapper ul li:hover {
+    opacity: 1;
+}
+
+.logo-link,
+.search-link,
+.cart-link {
+    width: 18px;
+    display: block;
+}
+
+
+
+
+.main-highlight-wrapper,
+.second-highlight-wrapper,
+.third-highlight-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    height: 580px;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding-top: 80px;  
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #1d1d1f;
+    width: 100%;
+    margin: 0;
+    
+}
+
+
+.main-highlight-wrapper {
+    background-image: url(images/c-body/hero_iphone_family.jpg);
+    margin-bottom: 20px;
+    
+}
+
+
+.model {
+    font-weight: 700;
+    font-size: 20px;
+    margin-top: 30px;
+    margin-top: -10px;
+}
+
+.brief-description {
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+
+.second-highlight-wrapper {
+    background-image: url(images/c-body/father.jpg);
+
+    margin-bottom: 20px;
+}
+
+
+.third-highlight-wrapper {
+    background-image: url(images/c-body/hero_college_students.jpg);
+  
+    margin-bottom: 10px;
+}
+
+
+.title-wrapper {
+    color:black;
+    font-weight: 600;
+    font-size: 24pxpx;
+    margin-bottom: 10px;
+    margin-top: -30px
+
+}
+
+.description-wrapper {
+    font-size: 22px;
+    padding: 10px 0;
+    margin-top: -10px
+
+}
+
+
+.links-wrapper-3 ul,
+.links-wrapper-3-2 ul,
+.links-wrapper-3-2-2 ul,
+.links-wrapper-3-2-3 ul,
+.links-wrapper-3-2-4 ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 9px;
+    padding: 0;
+}
+
+.links-wrapper-3 ul li,
+.links-wrapper-3-2 ul li,
+.links-wrapper-3-2-2 ul li,
+.links-wrapper-3-2-3 ul li,
+.links-wrapper-3-2-4 ul li {
+    display: inline-block;
+  
+}
+.links-wrapper-3-2 ul li:nth-child(2) a,
+.links-wrapper-3 ul li:nth-child(2) a,
+.links-wrapper-3-2-2 ul li:nth-child(2) a,
+.links-wrapper-3-2-3 ul li:nth-child(2) a,
+.links-wrapper-3-2-4 ul li:nth-child(2) a {
+    background-color: transparent;
+    color: #0071e3 !important;
+    border: 1.5px solid #0071e3;
+    transition: all 0.2s ease;
+}
+
+.links-wrapper-3-2 ul li:nth-child(2) a:hover,
+.links-wrapper-3 ul li:nth-child(2) a:hover,
+.links-wrapper-3-2-2 ul li:nth-child(2) a:hover,
+.links-wrapper-3-2-3 ul li:nth-child(2) a:hover,
+.links-wrapper-3-2-4 ul li:nth-child(2) a:hover {
+    background-color:#0071e3 !important;
+    color: #ffffff !important;
+    border: 1.5px solid #0071e3;
+
+}
+
+
+.links-wrapper-3-2 ul li:nth-child(2) a:active,
+.links-wrapper-3-2 ul li:nth-child(2) a:focus,
+.links-wrapper-3 ul li:nth-child(2) a:active,
+.links-wrapper-3 ul li:nth-child(2) a:focus,
+.links-wrapper-3-2-2 ul li:nth-child(2) a:active,
+.links-wrapper-3-2-2 ul li:nth-child(2) a:focus,
+.links-wrapper-3-2-3 ul li:nth-child(2) a:active,
+.links-wrapper-3-2-3 ul li:nth-child(2) a:focus,
+.links-wrapper-3-2-4 ul li:nth-child(2) a:active,
+.links-wrapper-3-2-4 ul li:nth-child(2) a:focus {
+    background-color: #0071e3 !important;
+    color: #ffffff!important;
+    border: 1.5px solid #0071e3;
+}
+
+
+.links-wrapper-3 a,
+.links-wrapper-3-2 a,
+.links-wrapper-3-2-2 a,
+.links-wrapper-3-2-3 a,
+.links-wrapper-3-2-4 a {
+    background-color: #0071e3;
+    color: #ffffff !important;
+    padding: 8px 20px;
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 999px;
+    text-decoration: none;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.links-wrapper-3 a:hover,
+.links-wrapper-3-2 a:hover,
+.links-wrapper-3-2-2 a:hover,
+.links-wrapper-3-2-3 a:hover,
+.links-wrapper-3-2-4 a:hover {
+    background-color: #0077ed;
+}
+
+
+.fourth-highlight-wrapper,
+.fifth-highlight-wrapper,
+.sixth-highlight-wrapper {
+    display: flex;
+    justify-content: space-between;
+    background: #fff;
+}
+
+
+.left-side-wrapper,
+.right-side-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    height: 580px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    width: 48.5%;
+    padding-top: 54px;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.fourth-highlight-wrapper .left-side-wrapper {
+    background-image: url("images/c-body/macbook.jpg");
+    margin: 1% 0.5% 0% 1%;
+}
+.fourth-highlight-wrapper .right-side-wrapper {
+    background-image: url(images/c-body/promo_ipad_air_m4.jpg);
+    margin: 1% 1% 0% 0.5%;
+}
+
+
+
+
+.fifth-highlight-wrapper .left-side-wrapper {
+    background-image: url(images/c-body/promo_macbook_pro.jpg);
+    margin: 1% 0.5% 0% 1%;
+}
+.fifth-highlight-wrapper .right-side-wrapper {
+    background-image: url(images/c-body/promo_apple_watch_series_11.jpg);
+    background-color: #f5f5f7;
+    background-size: 126% auto;
+    background-position: center bottom;
+    margin: 1% 1% 0% 0.5%;
+}
+
+
+
+.section-logo {
+    width: 230px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+   
+
+
+
+.sixth-highlight-wrapper .left-side-wrapper {
+    background-image: url(images/c-body/promo_apple_card_airpods.jpg);
+    background-color: #f5f5f7;
+    background-size: 90% auto;
+    background-position: center bottom;
+    margin: 1% 0.5% 0% 1%;
+}
+.sixth-highlight-wrapper .right-side-wrapper {
+    background-image: url(images/c-body/promo_iphone_tradein.jpg);
+    background-color: #f5f5f7;
+    background-size: 90% auto;
+    background-position: center bottom;
+    margin: 1% 1% 0% 0.5%;
+  
+}
+
+
+
+.section-logo-2 {
+    width: 100px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+   
+
+.title-wrapper-2-2 {
+    font-weight: 700;
+    font-size: 32px;
+    margin-top: -8px;
+    color: black;
+  
+}
+.description-wraper-2-2-9{
+    margin-top: -7px;
+}
+.description-wraper-2-2 {
+    font-size: 18px;
+    margin-top: 8px;
+  color: black;
+}
+
+.title-wrapper-2-2-3 {
+    color: white;
+    font-weight: 700;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.description-wraper-2-2-3 {
+    color: black;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.title-wrapper-2-2-4 {
+    color: black;
+    font-weight: 700;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.description-wrapper-2-2-4 {
+    color:black;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.tittle-wrapper-2-2-3 {
+    font-weight: 700;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+
+.footer-wrapper {
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+    font-size: 13px;
+    width: 100%;
+    max-width: 980px;
+    text-align: justify;
+    padding: 20px 10px;
+    margin: 0 auto;
+}
+
+.upper-text-container {
+    border-bottom: 1px solid #d2d2d7;
+    color: #868686;
+    padding: 17px 0 20px;
+    font-size: 12px;
+}
+
+.upper-text-container a {
+    text-decoration: none;
+    color: black;
+}
+.upper-text-container a:hover {
+    text-decoration: underline;
+}
+
+.footer-links-wrapper {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    font-size: 12px;
+}
+.footer-links-wrapper ul {
+    list-style: none;
+    padding-bottom: 20px;
+}
+.footer-links-wrapper ul li {
+    padding: 5px 0;
+    font-size: 0.9em;
+}
+.footer-links-wrapper a {
+    text-decoration: none;
+    color: #515154;
+}
+.footer-links-wrapper a:hover {
+    text-decoration: underline;
+}
+.footer-links-wrapper h3 {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.my-apple-wrapper {
+    font-size: 12px;
+    border-bottom: 1px solid #d2d2d7;
+    padding-bottom: 20px;
+    margin-bottom: 10px;
+    color: #1d1d1f;
+}
+
+.my-apple-wrapper a, 
+.my-apple-wrapper a:visited {
+    color: #0066cc; 
+    text-decoration: underline; 
+}
+
+.copyright-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0 20px;
+    font-size: 12px;
+}
+
+.footer-links-terms ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-links-terms ul li {
+    display: inline-block;
+    padding: 0 5px;
+    border-right: 1px solid #ccc;
+}
+.footer-links-terms ul li:last-child {
+    border-right: 0;
+}
+.footer-links-terms a {
+    text-decoration: none;
+    color: #515154;
+}
+.footer-links-terms a:hover {
+    text-decoration: underline;
+}
+
+.flag-wrapper {
+    display: inline-block;
+    vertical-align: middle;
+}
+.footer-country-name {
+    display: inline-block;
+    vertical-align: top;
+    font-size: 12px;
+}
+
+
+@media only screen and (max-width: 768px) {
+    
+    /* Hide all nav links on mobile */
+    .header-wrapper .header-links-wrapper ul li {
+        display: none;
+    }
+
+    /* Only show logo, search and cart */
+    .header-wrapper .header-links-wrapper ul li:first-child,
+    .header-wrapper .header-links-wrapper ul li:nth-last-child(1),
+    .header-wrapper .header-links-wrapper ul li:nth-last-child(2) {
+        display: inline-block;
+    }
+
+    /* Make sections stack and fit screen */
+    .main-highlight-wrapper,
+    .second-highlight-wrapper,
+    .third-highlight-wrapper {
+        height: auto;
+        min-height: 400px;
+        background-size: cover;
+        padding: 60px 15px 30px;
+    }
+
+    .model {
+        font-size: 16px;
+    }
+
+    .brief-description {
+        font-size: 18px;
+    }
+}
+.upper-text-container, 
+.footer-links-wrapper,
+.my-apple-wrapper,
+.copyright-wrapper{
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
